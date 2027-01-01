@@ -2,7 +2,7 @@
 
 **I build security tools and the web apps around them.**
 
-Cybersecurity student (B.Tech, SRM Institute of Science and Technology, graduating 2027), working across vulnerability management, full-stack development and SAP ABAP Cloud.
+Cybersecurity student , working across vulnerability management, full-stack development and SAP ABAP Cloud.
 
 ## Featured project
 
